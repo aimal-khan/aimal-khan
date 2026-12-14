@@ -1,16 +1,19 @@
 # Hi, I'm Aimal Khan
 
-I build software that turns raw data into something people can use. That might mean joining a stream of retail transactions so a team can track sales by store, or getting a computer vision model to run on a laptop webcam.
+I work in data engineering and applied machine learning. After more than four years in e-commerce operations, I’m especially interested in problems I’ve had to solve myself, like forecasting inventory needs from sales history and tracking down delays in fulfillment.
 
-I'm based in Pakistan and open to roles and collaborations worldwide. [Get in touch on LinkedIn](https://www.linkedin.com/in/aimalkhann/).
+I’m based in Islamabad and open to roles and collaborations worldwide. [Get in touch on LinkedIn](https://www.linkedin.com/in/aimalkhann/).
 
-## Selected projects
+## What I’m working on
+
+**[KneeWS](https://github.com/hunzalasheikh1/kneews)** is my team's ongoing final-year project at FAST-NUCES. If a radiology report never mentions a finding, should a model learn that the finding is absent? With complete expert labels for only 58 of 4,407 knee MRI studies, that distinction matters.
+
+We’re building a [study review interface](https://github.com/hunzalasheikh1/kneews/blob/main/web/app/page.tsx) alongside our [research pipeline](https://github.com/hunzalasheikh1/kneews/tree/main/backend/app/research). You can also [walk through a synthetic case](https://github.com/aimal-khan/KneeWS#try-the-walkthrough) or [compare our earlier experiments](https://github.com/aimal-khan/KneeWS#key-results).
+
+## Projects you can try
 
 **[Retail data warehouse](https://github.com/aimal-khan/retail-data-warehouse-design)**  
 A Python pipeline matches incoming transactions with customer and product records and loads them into MySQL. You can [check all 550,068 transactions](https://github.com/aimal-khan/retail-data-warehouse-design#check-the-sample-without-mysql) with Python alone or load the warehouse and run 20 SQL queries.
-
-**[KneeWS](https://github.com/aimal-khan/KneeWS)**  
-Only 58 of 4,407 knee MRI studies had complete expert labels. Our team used multilingual radiology reports to generate training labels for the rest. Calibrating those labels improved our public Kaggle AUC from 0.613 to 0.664. [Explore a synthetic case](https://github.com/aimal-khan/KneeWS#try-the-walkthrough).
 
 **[Edge danger-zone detector](https://github.com/aimal-khan/edge-danger-zone-detector)**  
 Draw a zone on a live webcam feed. The laptop demo flags people inside the zone when it cannot confirm a helmet. [Watch the recorded demo](https://github.com/aimal-khan/edge-danger-zone-detector#readme).
