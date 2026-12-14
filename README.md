@@ -7,15 +7,19 @@ I'm based in Pakistan and open to roles and collaborations worldwide. [Get in to
 ## Selected projects
 
 **[Retail data warehouse](https://github.com/aimal-khan/retail-data-warehouse-design)**  
-A Python pipeline matches incoming transactions with customer and product records and loads them into MySQL. Try the 20 SQL queries on the sample data to see which product categories bring in the most revenue or compare stores by quarter.
+A Python pipeline matches incoming transactions with customer and product records and loads them into MySQL. You can [check all 550,068 transactions](https://github.com/aimal-khan/retail-data-warehouse-design#check-the-sample-without-mysql) with Python alone or load the warehouse and run 20 SQL queries.
 
 **[KneeWS](https://github.com/aimal-khan/KneeWS)**  
-Only 58 of 4,407 knee MRI studies had complete expert labels. Our team used multilingual radiology reports to generate training labels for the rest. Calibrating those labels improved our public Kaggle AUC from 0.613 to 0.664.
+Only 58 of 4,407 knee MRI studies had complete expert labels. Our team used multilingual radiology reports to generate training labels for the rest. Calibrating those labels improved our public Kaggle AUC from 0.613 to 0.664. [Explore a synthetic case](https://github.com/aimal-khan/KneeWS#try-the-walkthrough).
 
 **[Edge danger-zone detector](https://github.com/aimal-khan/edge-danger-zone-detector)**  
-Draw a zone on a live webcam feed. The demo flags anyone who enters without a helmet. It runs locally on a laptop or Raspberry Pi with ONNX Runtime.
+Draw a zone on a live webcam feed. The laptop demo flags people inside the zone when it cannot confirm a helmet. [Watch the recorded demo](https://github.com/aimal-khan/edge-danger-zone-detector#readme).
 
 **[MultiSocial++](https://github.com/aimal-khan/MultiSocial-Plus-Plus)**  
-How much smaller can a multilingual text classifier get? Exporting the model to ONNX and using INT8 quantization cut its size from 1,112 MB to 279 MB. The repository includes CPU benchmarks and evaluation across 18 languages.
+INT8 quantization shrank the ONNX text classifier from 1,112 MB to 279 MB. [Compare speed and macro F1](https://github.com/aimal-khan/MultiSocial-Plus-Plus#cpu-results) across model variants.
 
-More work in [electricity demand forecasting](https://github.com/aimal-khan/energy-demand-forecasting-ml), [network intrusion detection](https://github.com/aimal-khan/deep-learning-nids) and [e-commerce review analysis](https://github.com/aimal-khan/e-commerce-rag-engine).
+### More projects
+
+- [Electricity demand forecasts](https://github.com/aimal-khan/energy-demand-forecasting-ml) and [network intrusion detection](https://github.com/aimal-khan/deep-learning-nids)
+- [E-commerce order management](https://github.com/aimal-khan/relational-db-design-case-study) and [review analysis](https://github.com/aimal-khan/e-commerce-rag-engine)
+- [Model compression](https://github.com/aimal-khan/edge-model-compression) and [neural architecture search](https://github.com/aimal-khan/edge-distill-nas)
