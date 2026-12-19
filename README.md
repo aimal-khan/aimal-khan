@@ -1,33 +1,37 @@
 ![Aimal Khan · Data engineering and applied ML · Islamabad, Pakistan](islamabad.png)
 
-I’m Aimal. I work on applied machine learning and data systems. I like the part where a result looks convincing and you have to figure out whether to trust it.
+I’m Aimal. I build data pipelines and test machine learning models. Lately I’ve been looking at what happens when a model has to run on a laptop, or when most of the training data has incomplete labels.
 
-That’s taken me from checking half a million transactions in a [MySQL warehouse](https://github.com/aimal-khan/retail-data-warehouse-design) to working with my team on a [knee MRI review tool](https://github.com/hunzalasheikh1/kneews). Most of my work is in Python, SQL and PyTorch.
+I work in Python, SQL and PyTorch. I’m open to engineering roles and research collaborations worldwide. [Get in touch on LinkedIn](https://www.linkedin.com/in/aimalkhann/)
 
-I’m based in Islamabad and open to engineering roles and research collaborations worldwide. [Get in touch on LinkedIn](https://www.linkedin.com/in/aimalkhann/)
+## Which model fits in 12 MB?
 
-## Two models, a quarter of the size
+Give an image classifier **4 ms per image** and the most accurate model in my [ResNet-18 benchmark](https://github.com/aimal-khan/edge-model-compression) misses the deadline. Two smaller models make it.
 
-INT8 quantization shrank both models by about 75%. The image classifier kept its accuracy. The multilingual text detector lost nearly five points of macro F1.
+**[Try different limits in Colab](https://colab.research.google.com/github/aimal-khan/aimal-khan/blob/main/model-budget.ipynb)** · [Read the notebook on GitHub](https://github.com/aimal-khan/aimal-khan/blob/main/model-budget.ipynb)
+
+Try lowering the budget to 10 MB. The notebook uses saved CPU measurements, so you can change the limits without downloading weights or training a model.
+
+INT8 quantization cut both files by about 75%. The image classifier kept its accuracy. The text detector lost nearly five points of macro F1.
 
 | CPU experiment | Model size | Before → after |
 | --- | --- | --- |
 | [ResNet-18 on CIFAR-10](https://github.com/aimal-khan/edge-model-compression) | 42.70 → 10.71 MB | 83.62% → 83.62% accuracy |
 | [MultiSocial++ across 18 languages](https://github.com/aimal-khan/MultiSocial-Plus-Plus#cpu-results) | 1,112.4 → 278.9 MB | 0.8132 → 0.7639 macro F1 |
 
-What caught my eye in the [ResNet benchmark](https://github.com/aimal-khan/edge-model-compression/blob/main/results/full_benchmark_comparison.csv) was how little unstructured pruning helped. Setting nearly half the weights to zero left the file at 42.70 MB and barely changed inference time. Post-training quantization cut it from 9.30 to 3.75 ms per image.
-
 ## KneeWS · When a report says nothing about a tear
 
-My team at FAST-NUCES is building [KneeWS](https://github.com/hunzalasheikh1/kneews) to review knee MRI studies. Only 58 of the 4,407 studies in our training set had complete expert labels. We used radiology reports in several languages to fill in the gaps.
+My team at FAST-NUCES is building [KneeWS](https://github.com/hunzalasheikh1/kneews) to review knee MRI studies. Only 58 of the 4,407 studies in our training set had complete expert labels. We used multilingual radiology reports to estimate the missing labels.
 
-A report might explicitly rule out a tear or simply say nothing about it. Our [interactive walkthrough](https://github.com/aimal-khan/KneeWS#try-the-walkthrough) lets you change how those two cases count during training. You can also explore the [review interface](https://github.com/hunzalasheikh1/kneews/blob/main/web/app/page.tsx), [research code](https://github.com/hunzalasheikh1/kneews/tree/main/backend/app/research) and [early experiments](https://github.com/aimal-khan/KneeWS#key-results).
+A report might explicitly rule out a tear or simply say nothing about it. Our [interactive walkthrough](https://github.com/aimal-khan/KneeWS#try-the-walkthrough) lets you change how those two cases count during training.
+
+I proposed [Playwright checks for the Validation and Second Look screens](https://github.com/hunzalasheikh1/kneews/pull/4). You can follow those checks into the [review interface](https://github.com/hunzalasheikh1/kneews/blob/main/web/app/page.tsx) or explore the [research code](https://github.com/hunzalasheikh1/kneews/tree/main/backend/app/research).
 
 ## Try a project
 
 - **[Data engineering](https://github.com/aimal-khan/retail-data-warehouse-design#check-the-sample-without-mysql)** · Reconcile 550,068 transactions with a single Python command, then check the totals against the SQL warehouse.
 - **[Computer vision](https://github.com/aimal-khan/edge-danger-zone-detector#readme)** · Watch the worker’s feet in the recorded demo. The prototype checks for a helmet when they cross the line.
-- **[Network intrusion detection](https://github.com/aimal-khan/deep-learning-nids#test-results)** · Compare five classifiers and see how XGBoost’s errors break down. It missed 13,820 attacks and raised 1,878 false alarms.
+- **[Network intrusion detection](https://github.com/aimal-khan/deep-learning-nids#test-results)** · Compare five classifiers. XGBoost scored 91.05% on the test set, yet missed 13,820 attacks.
 
 <details>
 <summary>More experiments and tools</summary>
