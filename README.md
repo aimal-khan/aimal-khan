@@ -1,4 +1,4 @@
-![Aimal Khan · Applied ML and data engineering · Halftone portrait with pixelated edges](aimal-khan.png)
+![Aimal Khan · Applied ML and data engineering · An open notebook overlooking Islamabad](field-notes.png)
 
 I’m Aimal. I build data pipelines and test machine learning models. Lately I’ve been looking at what happens when a model has to run on a laptop, or when most of the training data has incomplete labels.
 
