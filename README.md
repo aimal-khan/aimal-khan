@@ -1,25 +1,26 @@
-# Hi, I'm Aimal Khan
+![Aimal Khan · Data engineering and applied ML · Islamabad, Pakistan](islamabad.png)
 
-I work in data engineering and applied machine learning. After more than four years in e-commerce operations, I’m especially interested in problems I’ve had to solve myself, like forecasting inventory needs from sales history and tracking down delays in fulfillment.
+I spent over four years in e-commerce operations. One question from that work still shapes what I build in Python and SQL. **If the store shows eight units and the warehouse has five, which orders can we ship?**
 
-I’m based in Islamabad and open to roles and collaborations worldwide. [Get in touch on LinkedIn](https://www.linkedin.com/in/aimalkhann/).
+My [order reconciliation tool](https://github.com/aimal-khan/ecommerce-ops-reconciliation) reserves stock one order at a time and flags shortages in Excel. [Follow two orders through the same five units →](https://github.com/aimal-khan/ecommerce-ops-reconciliation#one-sku-two-decisions)
 
-## What I’m working on
+I’m open to roles and collaborations worldwide. [Connect on LinkedIn](https://www.linkedin.com/in/aimalkhann/)
 
-**[KneeWS](https://github.com/hunzalasheikh1/kneews)** is my team's ongoing final-year project at FAST-NUCES. If a radiology report never mentions a finding, should a model learn that the finding is absent? With complete expert labels for only 58 of 4,407 knee MRI studies, that distinction matters.
+## KneeWS · Learning from incomplete MRI reports
 
-We’re building a [study review interface](https://github.com/hunzalasheikh1/kneews/blob/main/web/app/page.tsx) alongside our [research pipeline](https://github.com/hunzalasheikh1/kneews/tree/main/backend/app/research). You can also [walk through a synthetic case](https://github.com/aimal-khan/KneeWS#try-the-walkthrough) or [compare our earlier experiments](https://github.com/aimal-khan/KneeWS#key-results).
+If a radiology report never mentions a finding, should a model learn that the finding is absent?
+
+That’s the question my team at FAST-NUCES is studying in [KneeWS](https://github.com/hunzalasheikh1/kneews). Only **58 of 4,407** knee MRI studies in our training set had complete expert labels. We use multilingual reports to estimate the rest. In the [synthetic walkthrough](https://github.com/aimal-khan/KneeWS#try-the-walkthrough), you can change how the model treats an unmentioned finding and see which labels change.
+
+[Review interface](https://github.com/hunzalasheikh1/kneews/blob/main/web/app/page.tsx) · [Research code](https://github.com/hunzalasheikh1/kneews/tree/main/backend/app/research) · [Early results](https://github.com/aimal-khan/KneeWS#key-results)
 
 ## Projects you can try
 
-**[Retail data warehouse](https://github.com/aimal-khan/retail-data-warehouse-design)**  
-A Python pipeline matches incoming transactions with customer and product records and loads them into MySQL. You can [check all 550,068 transactions](https://github.com/aimal-khan/retail-data-warehouse-design#check-the-sample-without-mysql) with Python alone or load the warehouse and run 20 SQL queries.
-
-**[Edge danger-zone detector](https://github.com/aimal-khan/edge-danger-zone-detector)**  
-Draw a zone on a live webcam feed. The laptop demo flags people inside the zone when it cannot confirm a helmet. [Watch the recorded demo](https://github.com/aimal-khan/edge-danger-zone-detector#readme).
-
-**[MultiSocial++](https://github.com/aimal-khan/MultiSocial-Plus-Plus)**  
-INT8 quantization shrank the ONNX text classifier from 1,112 MB to 279 MB. [Compare speed and macro F1](https://github.com/aimal-khan/MultiSocial-Plus-Plus#cpu-results) across model variants.
+| Project | Where to start |
+| --- | --- |
+| [Retail data warehouse](https://github.com/aimal-khan/retail-data-warehouse-design) | [Check 550,068 transactions](https://github.com/aimal-khan/retail-data-warehouse-design#check-the-sample-without-mysql) with Python, then compare the total against the MySQL warehouse. |
+| [MultiSocial++](https://github.com/aimal-khan/MultiSocial-Plus-Plus) | [Compare CPU results](https://github.com/aimal-khan/MultiSocial-Plus-Plus#cpu-results) across 18 languages, including Urdu. INT8 quantization cut model size by 74.9%. Macro F1 fell from 0.8132 to 0.7639. |
+| [Edge danger-zone detector](https://github.com/aimal-khan/edge-danger-zone-detector) | [Watch the demo](https://github.com/aimal-khan/edge-danger-zone-detector#readme) and follow the worker’s feet. The prototype checks for a helmet when they cross the boundary. |
 
 ### More projects
 
